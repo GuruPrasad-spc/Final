@@ -1,0 +1,76 @@
+/* Full layout wrapper */
+.layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.topbar {
+  background-color: #226ebb;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.role {
+  background: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: #226ebb;
+  font-weight: bold;
+}
+
+/* Sidebar + Main container */
+.content {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: white;
+  padding-top: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 14px 20px;
+  border-bottom: 1px solid #334155;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 15px;
+}
+
+.sidebar li:hover {
+  background-color: #334155;
+}
+
+/* Changing page content area */
+.main-panel {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  background-color: #eef2f5;
+}

@@ -1,0 +1,78 @@
+.users-page {
+  padding: 10px;
+}
+
+.users-page h2 {
+  margin-bottom: 15px;
+}
+
+/* Create User Box */
+.create-user {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 450px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.create-user form {
+  display: flex;
+  gap: 10px;
+}
+
+.create-user input,
+.create-user select {
+  padding: 6px;
+}
+
+.create-user button {
+  background-color: #226ebb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Users Table */
+.users-table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.users-table th {
+  background-color: #1e293b;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.users-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Status */
+.active {
+  color: green;
+  font-weight: bold;
+}
+
+.disabled {
+  color: red;
+  font-weight: bold;
+}
+
+/* Action button */
+.toggle-btn {
+  background-color: #eab308;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,66 @@
+.records-page {
+  padding: 10px;
+}
+
+.records-page h2 {
+  margin-bottom: 15px;
+  color: #226ebb;
+}
+
+/* Table design */
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.records-table th {
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.records-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Status tags */
+.status-valid {
+  color: green;
+  font-weight: bold;
+}
+
+.status-tampered {
+  color: red;
+  font-weight: bold;
+}
+
+/* Buttons */
+.view-btn,
+.verify-btn {
+  padding: 5px 10px;
+  border: none;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-btn {
+  background-color: #226ebb;
+  color: white;
+}
+
+.verify-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+.verify-btn:hover,
+.view-btn:hover {
+  opacity: 0.8;
+}

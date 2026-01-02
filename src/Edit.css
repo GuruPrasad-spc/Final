@@ -1,0 +1,55 @@
+.edit-page {
+  padding: 10px;
+}
+
+.edit-page h2 {
+  margin-bottom: 15px;
+  color: #000;
+}
+
+/* Table */
+.edit-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.edit-table th {
+  background-color: #1e293b;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.edit-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Access tags */
+.access-owner {
+  color: green;
+  font-weight: bold;
+}
+
+.access-shared {
+  color: #eab308;
+  font-weight: bold;
+}
+
+/* Edit button */
+.edit-btn {
+  background-color: #226ebb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  opacity: 0.85;
+}
